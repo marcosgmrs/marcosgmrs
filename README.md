@@ -48,6 +48,8 @@
 
 | Projeto | Descrição | Status | Deploy |
 |---|---|---|---|
+| Intranet SEDSODH 🔒 | Intranet da secretaria: notícias, ferramentas de PDF/imagem na rede, chamados GLPI e módulos por grupo do AD. Angular 22 + NestJS + PostgreSQL + Docker | 🔄 Em andamento | Uso interno |
+| Painel de Suporte TI 🔒 | Preparação de máquinas, ativação do Office e impressoras via PowerShell, com dados criptografados no navegador. Hoje integrado à intranet | ✅ Concluído | Uso interno |
 | OPI-RJ 🔒 | Portal do Observatório da Pessoa Idosa (RJ) — mapa dos 92 municípios, indicadores, comparador e dados abertos. React + Vite | ✅ Concluído | [Ver online](https://opi-rj.os.eti.br) |
 | OPI API 🔒 | API REST (FastAPI) que coleta, versiona e serve os indicadores do OPI, com coletores agendados no GitHub Actions | ✅ Concluído | [Ver online](https://opi-api.os.eti.br) |
 | SIME 🔒 | Sistema de monitoramento sobre o envelhecimento para a SEIJES-RJ — Angular 21 + pipeline de dados em Python | ✅ Concluído | [Ver online](https://sime.os.eti.br) |

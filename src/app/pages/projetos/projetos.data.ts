@@ -4,14 +4,27 @@ export interface Projeto {
   tecnologias: string[]
   // Repositórios privados não têm link público
   github?: string
-  deploy: string
+  // Sistemas internos (rede da secretaria) não têm endereço público
+  deploy?: string
   destaque: boolean
 }
 
 export const PROJETOS: Projeto[] = [
   {
+    nome: 'Intranet SEDSODH',
+    descricao: 'Intranet da Secretaria de Estado de Desenvolvimento Social e Direitos Humanos (RJ): notícias com fluxo editorial, portal de sistemas, 17 ferramentas de PDF/imagem que não tiram o arquivo da rede, chamados de TI integrados ao GLPI e módulos liberados por grupo do Active Directory. Roda em servidor próprio da secretaria, com auditoria e acessibilidade (alto contraste, tamanho de fonte, VLibras).',
+    tecnologias: ['Angular 22', 'Signals', 'Zoneless', 'NestJS', 'PostgreSQL', 'Drizzle', 'Docker', 'LDAP/AD', 'GLPI'],
+    destaque: true
+  },
+  {
+    nome: 'Painel de Suporte TI',
+    descricao: 'Alternativa prática à GPO para os técnicos da SEDSODH: preparação de máquina nova (nome e domínio), ativação guiada do Office, instalação da impressora do setor e correção de clones, cada um com um comando de PowerShell. Dados sensíveis criptografados no navegador (Web Crypto) e acesso restrito à rede da secretaria. Hoje integrado à intranet.',
+    tecnologias: ['JavaScript', 'Web Crypto', 'PowerShell', 'Vercel Middleware', 'CSP', 'Nginx'],
+    destaque: true
+  },
+  {
     nome: 'OPI-RJ',
-    descricao: 'Portal do Observatório da Pessoa Idosa do Rio de Janeiro. Mapa coroplético dos 92 municípios, painel de indicadores por município, comparador lado a lado, dados abertos com export CSV/JSON e foco em acessibilidade — tudo lido ao vivo da OPI API.',
+    descricao: 'Portal do Observatório da Pessoa Idosa do Rio de Janeiro. Mapa coroplético dos 92 municípios, painel de indicadores por município, comparador lado a lado, lentes de Demanda × Oferta e Presença do Estado no mapa, dados abertos com export CSV/JSON e foco em acessibilidade — tudo lido ao vivo da OPI API.',
     tecnologias: ['React', 'TypeScript', 'Vite', 'Leaflet', 'SVG Charts', 'Acessibilidade'],
     deploy: 'https://opi-rj.os.eti.br',
     destaque: true

@@ -1,6 +1,6 @@
 <div class="projetos-header">
   <h2>Projetos</h2>
-  <p>Aplicações desenvolvidas durante minha jornada de aprendizado.</p>
+  <p>Do aprendizado aos sistemas em produção no serviço público.</p>
 </div>
 
 <div class="projetos-lista">
@@ -14,7 +14,11 @@
           } @else {
             <span class="projeto-privado">Repositório privado</span>
           }
-          <a [href]="projeto.deploy" target="_blank" rel="noopener noreferrer">Ver online →</a>
+          @if (projeto.deploy) {
+            <a [href]="projeto.deploy" target="_blank" rel="noopener noreferrer">Ver online →</a>
+          } @else {
+            <span class="projeto-privado">Uso interno</span>
+          }
         </div>
       </div>
       <p class="projeto-descricao">{{ projeto.descricao }}</p>

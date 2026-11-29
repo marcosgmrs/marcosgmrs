@@ -33,6 +33,10 @@ export class Habilidades {
     { nome: 'Leaflet', categoria: 'Primeiros passos', contexto: 'Mapas do OPI-RJ e do SIME' },
     { nome: 'Python', categoria: 'Primeiros passos', contexto: 'Pipeline de dados do SIME e OPI API' },
     { nome: 'FastAPI', categoria: 'Primeiros passos', contexto: 'Usado na OPI API' },
+    { nome: 'NestJS', categoria: 'Primeiros passos', contexto: 'API da Intranet SEDSODH' },
+    { nome: 'PostgreSQL', categoria: 'Primeiros passos', contexto: 'Intranet SEDSODH e OPI API' },
+    { nome: 'Docker', categoria: 'Primeiros passos', contexto: 'Servidor da Intranet SEDSODH' },
+    { nome: 'PowerShell', categoria: 'Primeiros passos', contexto: 'Automação do Painel de Suporte TI' },
     { nome: 'Inglês', nivel: 60, categoria: 'Idiomas' },
     { nome: 'Espanhol', nivel: 20, categoria: 'Idiomas' },
   ]

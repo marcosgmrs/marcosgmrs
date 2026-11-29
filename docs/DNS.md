@@ -129,9 +129,9 @@ nome, por isso cada assunto tem o seu). Regras: no máximo 255 caracteres por re
 |---|---|---|
 | TXT | `cv.marc` | `Marcos Guimaraes \| Desenvolvedor Front-end (Angular + TypeScript) \| Sao Goncalo, RJ - aberto a remoto \| Mais: dig TXT {contato,projetos,stack,xp}.cv.marc.os.eti.br +short` |
 | TXT | `contato.cv.marc` | `contato@marc.os.eti.br \| https://marc.os.eti.br \| linkedin.com/in/marcosgmrs \| github.com/marcosgmrs` |
-| TXT | `projetos.cv.marc` | `OPI-RJ opi-rj.os.eti.br \| OPI API opi-api.os.eti.br \| SIME sime.os.eti.br \| Vibe Coding vibecoding.os.eti.br \| aprenda-angular.os.eti.br \| mineralogia.os.eti.br` |
-| TXT | `stack.cv.marc` | `Dia a dia: HTML, CSS, JavaScript, TypeScript, Angular, RxJS, Git \| Primeiros passos: React, Vite, Leaflet, Python, FastAPI \| Infra: Windows, Linux, redes, manutencao de PCs` |
-| TXT | `xp.cv.marc` | `2026- Suporte Tecnico SEIJES-RJ \| 2023-26 Suporte Tecnico SEPPENRJ \| 2022-23 Instrutor de Sistemas, Esc. Tec. San Marino \| 2022 Instrutor, Onyou \| Tecnico em Processamento de Dados` |
+| TXT | `projetos.cv.marc` | `Intranet SEDSODH (interno) \| OPI-RJ opi-rj.os.eti.br \| OPI API opi-api.os.eti.br \| SIME sime.os.eti.br \| Vibe Coding vibecoding.os.eti.br \| aprenda-angular.os.eti.br \| mineralogia.os.eti.br` |
+| TXT | `stack.cv.marc` | `Dia a dia: HTML, CSS, JavaScript, TypeScript, Angular, RxJS, Git \| Primeiros passos: React, NestJS, PostgreSQL, Docker, Python \| Infra: Windows, Linux, redes, manutencao de PCs` |
+| TXT | `xp.cv.marc` | `2026- Suporte Tecnico SEDSODH-RJ (intranet e painel de suporte) \| 2023-26 Suporte Tecnico SEPPENRJ \| 2022-23 Instrutor de Sistemas, Esc. Tec. San Marino \| 2022 Instrutor, Onyou \| Tecnico em Processamento de Dados` |
 
 > Na tabela acima o `|` aparece como `\|` só por causa do Markdown. Na Cloudflare, cole
 > com `|` normal e **sem aspas** (ela adiciona as aspas sozinha).
