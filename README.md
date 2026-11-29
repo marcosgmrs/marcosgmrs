@@ -7,9 +7,9 @@
   
   <h1>Marcos Guimarães</h1>
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B35&center=true&vCenter=true&width=435&lines=Desenvolvedor+Front-end+em+forma%C3%A7%C3%A3o;Angular+%2B+TypeScript+%2B+JavaScript;Buscando+primeira+vaga+j%C3%BAnior" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B35&center=true&vCenter=true&width=435&lines=Desenvolvedor+Full-stack;Angular+%2B+NestJS+%2B+TypeScript;Sistemas+no+servi%C3%A7o+p%C3%BAblico" alt="Typing SVG" />
   
-  <p>📍 São Gonçalo, RJ &nbsp;|&nbsp; 🎯 Desenvolvedor Front-end Júnior</p>
+  <p>📍 São Gonçalo, RJ &nbsp;|&nbsp; 🎯 Desenvolvedor Full-stack</p>
 
   <a href="https://marc.os.eti.br">
     <img src="https://img.shields.io/badge/marc.os.eti.br-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
