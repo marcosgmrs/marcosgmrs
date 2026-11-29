@@ -9,7 +9,8 @@
 //  ao mudar lá, atualize aqui também.
 // =====================================================================
 
-export const config = { matcher: '/' };
+// runtime Node.js: o "edge" foi descontinuado pela Vercel
+export const config = { matcher: '/', runtime: 'nodejs' };
 
 // Terminais que entendem cores ANSI
 const TERMINAL = /^(curl|wget|httpie|xh)\//i;
