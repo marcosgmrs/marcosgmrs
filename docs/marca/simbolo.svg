@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>marc.os</title>
+  <rect width="32" height="32" rx="7" fill="#0a0a0a"/>
+  <path d="M5.4 22.5V10.5M5.4 14.5a4 4 0 0 1 8 0v8M13.4 14.5a4 4 0 0 1 8 0v8"
+        fill="none" stroke="#e2e2e2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="25.6" cy="21.3" r="2.4" fill="#c8b560"/>
+</svg>

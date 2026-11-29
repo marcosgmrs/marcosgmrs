@@ -63,7 +63,7 @@
 .timeline-ano {
   font-size: 11px;
   color: var(--cor-texto-secundario);
-  font-family: monospace;
+  font-family: var(--fonte-mono);
   padding-top: 2px;
 }
 

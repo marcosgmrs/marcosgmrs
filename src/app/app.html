@@ -1,33 +1,59 @@
-<nav>
-  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-logo">MG</a>
+<a class="pular" href="#conteudo" (click)="pularParaConteudo($event)">Pular para o conteúdo</a>
+
+<nav aria-label="Principal">
+  <a routerLink="/" class="nav-logo" aria-label="marc.os — página inicial">
+    <span>marc</span><span class="ponto" aria-hidden="true"></span><span>os</span>
+  </a>
   <div class="nav-links">
-    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Início</a>
-    <a routerLink="/projetos" routerLinkActive="active">Projetos</a>
-    <a routerLink="/habilidades" routerLinkActive="active">Habilidades</a>
-    <a routerLink="/sobre" routerLinkActive="active">Sobre</a>
-    <a routerLink="/contato" routerLinkActive="active">Contato</a>
-    <a
-      [href]="site.webmail"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="nav-email"
-      title="Entrar no e-mail {{ site.email }}"
-      aria-label="Entrar no e-mail"
-    >
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="3" y="5" width="18" height="14" rx="2" />
-        <path d="m3 7 9 6 9-6" />
-      </svg>
-    </a>
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" ariaCurrentWhenActive="page">Início</a>
+    <a routerLink="/projetos" routerLinkActive="active" ariaCurrentWhenActive="page">Projetos</a>
+    <a routerLink="/habilidades" routerLinkActive="active" ariaCurrentWhenActive="page">Habilidades</a>
+    <a routerLink="/sobre" routerLinkActive="active" ariaCurrentWhenActive="page">Sobre</a>
+    <a routerLink="/contato" routerLinkActive="active" ariaCurrentWhenActive="page">Contato</a>
+    <div class="nav-acoes">
+      <button
+        type="button"
+        class="icone-btn"
+        (click)="tema.alternarTema()"
+        [attr.aria-label]="tema.tema() === 'escuro' ? 'Ativar tema claro' : 'Ativar tema escuro'"
+        [title]="tema.tema() === 'escuro' ? 'Tema claro' : 'Tema escuro'"
+      >
+        @if (tema.tema() === 'escuro') {
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+        } @else {
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
+          </svg>
+        }
+      </button>
+      <app-acessibilidade />
+      <a
+        [href]="site.webmail"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="icone-btn"
+        title="Entrar no e-mail {{ site.email }}"
+        aria-label="Entrar no e-mail"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg>
+      </a>
+    </div>
   </div>
 </nav>
 
-<div class="conteudo">
+<main class="conteudo" id="conteudo" tabindex="-1">
   <router-outlet />
-</div>
+</main>
 
 <footer>
+  <img src="favicon.svg" alt="" width="20" height="20" class="rodape-marca" />
   <a [href]="site.url">{{ site.dominio }}</a>
-  <span>·</span>
+  <span aria-hidden="true">·</span>
   <a [href]="'mailto:' + site.email">{{ site.email }}</a>
 </footer>

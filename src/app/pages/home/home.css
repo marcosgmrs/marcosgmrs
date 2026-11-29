@@ -3,6 +3,21 @@
   max-width: 640px;
 }
 
+/* Entrada em cascata dos elementos do hero */
+.hero > * {
+  animation: surgir 0.6s ease-out both;
+}
+
+.hero > :nth-child(2) { animation-delay: 0.08s; }
+.hero > :nth-child(3) { animation-delay: 0.16s; }
+.hero > :nth-child(4) { animation-delay: 0.24s; }
+.hero > :nth-child(5) { animation-delay: 0.32s; }
+
+@keyframes pulsar {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--cor-disponivel) 60%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 8px transparent; }
+}
+
 .hero-tag {
   display: inline-flex;
   align-items: center;
@@ -18,7 +33,9 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #4ade80;
+  background: var(--cor-disponivel);
+  box-shadow: 0 0 0 0 var(--cor-disponivel);
+  animation: pulsar 2.4s ease-out infinite;
   display: inline-block;
 }
 

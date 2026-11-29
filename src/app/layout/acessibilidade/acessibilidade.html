@@ -1,0 +1,40 @@
+<button
+  type="button"
+  class="icone-btn"
+  (click)="alternar()"
+  [attr.aria-expanded]="aberto()"
+  aria-controls="painel-acessibilidade"
+  aria-label="Acessibilidade"
+  title="Acessibilidade"
+>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="4.5" r="1.8" />
+    <path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6M12 14.5l3 6" />
+  </svg>
+</button>
+
+@if (aberto()) {
+  <div class="painel" id="painel-acessibilidade" role="dialog" aria-label="Opções de acessibilidade">
+    <div class="grupo">
+      <span class="rotulo" id="rotulo-fonte">Tamanho do texto</span>
+      <div class="segmentos" role="group" aria-labelledby="rotulo-fonte">
+        @for (f of fontes; track f.valor) {
+          <button
+            type="button"
+            [class.ativo]="tema.fonte() === f.valor"
+            [attr.aria-pressed]="tema.fonte() === f.valor"
+            [attr.aria-label]="f.rotulo"
+            (click)="tema.mudarFonte(f.valor)"
+          >
+            <span [style.font-size.px]="f.amostra" aria-hidden="true">A</span>
+          </button>
+        }
+      </div>
+    </div>
+
+    <label class="chave">
+      <input type="checkbox" [checked]="tema.altoContraste()" (change)="tema.alternarContraste()" />
+      <span>Alto contraste</span>
+    </label>
+  </div>
+}

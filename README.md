@@ -1,79 +1,89 @@
 <div align="center">
-  <img 
-    src="https://img.freepik.com/premium-vector/poster-cat-with-sunglasses-picture-cat-with-sun-it_910766-4036.jpg" 
-    width="120" 
-    style="border-radius: 50%"
-  />
-  
-  <h1>Marcos Guimarães</h1>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B35&center=true&vCenter=true&width=435&lines=Desenvolvedor+Full-stack;Angular+%2B+NestJS+%2B+TypeScript;Sistemas+no+servi%C3%A7o+p%C3%BAblico" alt="Typing SVG" />
-  
-  <p>📍 São Gonçalo, RJ &nbsp;|&nbsp; 🎯 Desenvolvedor Full-stack</p>
 
-  <a href="https://marc.os.eti.br">
-    <img src="https://img.shields.io/badge/marc.os.eti.br-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:contato@marc.os.eti.br">
-    <img src="https://img.shields.io/badge/contato@marc.os.eti.br-c8b560?style=for-the-badge&logo=maildotru&logoColor=black"/>
-  </a>
-  <a href="https://linkedin.com/in/marcosgmrs">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/marcosgmrs?tab=followers">
-    <img src="https://custom-icon-badges.demolab.com/github/followers/marcosgmrs?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
-  </a>
-  <a href="https://github.com/marcosgmrs?tab=repositories&sort=stargazers">
-    <img src="https://custom-icon-badges.demolab.com/github/stars/marcosgmrs?color=FF6B35&style=for-the-badge&labelColor=c95200&logo=star&label=Estrelas"/>
-  </a>
+<a href="https://marc.os.eti.br">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="docs/marca/banner-claro.png">
+    <img src="docs/marca/banner-escuro.png" alt="marc.os — Marcos Guimarães, Desenvolvedor Full-stack" width="100%">
+  </picture>
+</a>
+
+<br><br>
+
+<a href="https://marc.os.eti.br"><img src="https://img.shields.io/badge/marc.os.eti.br-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=c8b560" alt="Site"/></a>
+<a href="mailto:contato@marc.os.eti.br"><img src="https://img.shields.io/badge/contato@marc.os.eti.br-c8b560?style=for-the-badge&logo=gmail&logoColor=0a0a0a" alt="E-mail"/></a>
+<a href="https://linkedin.com/in/marcosgmrs"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=c8b560" alt="LinkedIn"/></a>
+
 </div>
 
----
+## 👋 Sobre
 
-### 🤖 Tecnologias
+Sou **Suporte Técnico e Desenvolvedor Full-stack** na SEDSODH, a Secretaria de Estado de Desenvolvimento Social e Direitos Humanos do Rio de Janeiro. Desenvolvo sistemas para o serviço público, da interface em **Angular** à API em **NestJS** e ao banco **PostgreSQL**.
 
-<img align="left" alt="HTML" title="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
-<img align="left" alt="CSS" title="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
-<img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"/>
-<img align="left" alt="Angular" title="Angular" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg"/>
-<img align="left" alt="Git" title="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
+Vim do suporte e da sala de aula: são mais de 15 anos de infraestrutura e de ensino de informática e programação. Isso me deixou à vontade com Active Directory, redes e PowerShell, e me ensinou a explicar tecnologia com clareza. Uso IA no fluxo de trabalho, sempre entendendo e revisando o código que entrego.
 
-<br/>
-<br/>
+📍 São Gonçalo, RJ · aberto a remoto
 
----
+```bash
+curl marc.os.eti.br                 # meu cartão de visita no terminal
+dig TXT cv.marc.os.eti.br +short    # e o currículo, direto do DNS
+```
 
-### 🚀 Projetos
+## 🧰 Tecnologias
 
-| Projeto | Descrição | Status | Deploy |
+**No dia a dia**
+
+<img alt="Angular" title="Angular" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angular/angular-original.svg"/>&nbsp;
+<img alt="TypeScript" title="TypeScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg"/>&nbsp;
+<img alt="JavaScript" title="JavaScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"/>&nbsp;
+<img alt="HTML" title="HTML" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg"/>&nbsp;
+<img alt="CSS" title="CSS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg"/>&nbsp;
+<img alt="RxJS" title="RxJS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rxjs/rxjs-original.svg"/>&nbsp;
+<img alt="Git" title="Git" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg"/>
+
+**Primeiros passos, já usados em projetos reais**
+
+<img alt="NestJS" title="NestJS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nestjs/nestjs-original.svg"/>&nbsp;
+<img alt="PostgreSQL" title="PostgreSQL" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"/>&nbsp;
+<img alt="Docker" title="Docker" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg"/>&nbsp;
+<img alt="React" title="React" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"/>&nbsp;
+<img alt="Vite" title="Vite" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg"/>&nbsp;
+<img alt="Python" title="Python" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"/>&nbsp;
+<img alt="FastAPI" title="FastAPI" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg"/>&nbsp;
+<img alt="PowerShell" title="PowerShell" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg"/>
+
+## 🚀 Projetos
+
+| Projeto | O que é | Stack | Onde |
 |---|---|---|---|
-| Intranet SEDSODH 🔒 | Intranet da secretaria: notícias, ferramentas de PDF/imagem na rede, chamados GLPI e módulos por grupo do AD. Angular 22 + NestJS + PostgreSQL + Docker | 🔄 Em andamento | Uso interno |
-| Painel de Suporte TI 🔒 | Preparação de máquinas, ativação do Office e impressoras via PowerShell, com dados criptografados no navegador. Hoje integrado à intranet | ✅ Concluído | Uso interno |
-| OPI-RJ 🔒 | Portal do Observatório da Pessoa Idosa (RJ) — mapa dos 92 municípios, indicadores, comparador e dados abertos. React + Vite | ✅ Concluído | [Ver online](https://opi-rj.os.eti.br) |
-| OPI API 🔒 | API REST (FastAPI) que coleta, versiona e serve os indicadores do OPI, com coletores agendados no GitHub Actions | ✅ Concluído | [Ver online](https://opi-api.os.eti.br) |
-| SIME 🔒 | Sistema de monitoramento sobre o envelhecimento para a SEIJES-RJ — Angular 21 + pipeline de dados em Python | ✅ Concluído | [Ver online](https://sime.os.eti.br) |
-| [marcosgmrs](https://github.com/marcosgmrs/marcosgmrs) | Portfólio desenvolvido em Angular, sobre progresso de aprendizado. | ✅ Concluído | [Ver online](https://marc.os.eti.br) |
-| [vibecoding](https://github.com/marcosgmrs/vibecoding) | Plataforma educacional em Angular com Signals, zoneless e fluxo assistido por IA | ✅ Concluído | [Ver online](https://vibecoding.os.eti.br) |
-| [Aprenda Angular](https://github.com/marcosgmrs/aprenda-angular) | Site educacional em Angular sobre desenvolvimento web — em português | ✅ Concluído | [Ver online](https://aprenda-angular.os.eti.br) |
-| [estudos-angular](https://github.com/marcosgmrs/estudos-angular) | App Angular com autenticação, guards, interceptors, API do GitHub e dashboard, aplicação das técnicas aprendidas no anterior | 🔄 Em andamento | [Ver online](https://meu-app-angular.os.eti.br) |
-| [mineralogia](https://github.com/marcosgmrs/mineralogia) | Catálogo satírico de minerais — ciência vs misticismo, com quiz interativo | ✅ Concluído | [Ver online](https://mineralogia.os.eti.br) |
+| **Intranet SEDSODH** 🔒 | Intranet da secretaria: notícias, 17 ferramentas de PDF/imagem dentro da rede, chamados no GLPI e módulos liberados por grupo do Active Directory | Angular 22 · NestJS · PostgreSQL · Docker | Uso interno |
+| **Painel de Suporte TI** 🔒 | Preparação de máquinas, ativação do Office e impressoras com um comando de PowerShell; dados criptografados no navegador | JavaScript · Web Crypto · PowerShell | Uso interno |
+| **OPI-RJ** 🔒 | Observatório da Pessoa Idosa do RJ: mapa dos 92 municípios, indicadores, comparador e dados abertos | React · Vite · Leaflet | [opi-rj.os.eti.br](https://opi-rj.os.eti.br) |
+| **OPI API** 🔒 | API que coleta, versiona e serve os indicadores do OPI, com coletores agendados | Python · FastAPI · PostgreSQL | [opi-api.os.eti.br](https://opi-api.os.eti.br) |
+| **SIME** 🔒 | Sistema de monitoramento sobre o envelhecimento (SEIJES/SEDSODH) | Angular 21 · ApexCharts · Python | [sime.os.eti.br](https://sime.os.eti.br) |
+| [**Vibe Coding**](https://github.com/marcosgmrs/vibecoding) | Plataforma educacional com Signals, zoneless e fluxo assistido por IA | Angular | [vibecoding.os.eti.br](https://vibecoding.os.eti.br) |
+| [**Aprenda Angular**](https://github.com/marcosgmrs/aprenda-angular) | Site educacional sobre desenvolvimento web, em português | Angular | [aprenda-angular.os.eti.br](https://aprenda-angular.os.eti.br) |
+| [**estudos-angular**](https://github.com/marcosgmrs/estudos-angular) | Autenticação, guards, interceptors e dashboard com a API do GitHub | Angular · RxJS | [meu-app-angular.os.eti.br](https://meu-app-angular.os.eti.br) |
+| [**mineralogia**](https://github.com/marcosgmrs/mineralogia) | Catálogo satírico de minerais: ciência vs. misticismo, com quiz | Angular | [mineralogia.os.eti.br](https://mineralogia.os.eti.br) |
 
 🔒 repositório privado
 
----|---|---|---|
-| [marcosgmrs](https://github.com/marcosgmrs/marcosgmrs) | Portfólio desenvolvido em Angular, sobre progresso de aprendizado. | ✅ Concluído | [Ver online](https://marcosgmrs.vercel.app) |
-| [Aprenda Angular](https://github.com/marcosgmrs/aprenda-angular) | Site educacional em Angular sobre desenvolvimento web — em português | ✅ Concluído | [Ver online](https://aprenda-angular.vercel.app) |
-| [estudos-angular](https://github.com/marcosgmrs/estudos-angular) | App Angular com autenticação, guards, interceptors, API do GitHub e dashboard, aplicação das técnicas aprendidas no anterior | 🔄 Em andamento | [Ver online](https://meus-estudos-angular.vercel.app) |
-| [vibecoding](https://github.com/marcosgmrs/vibecoding) | Site educacional em Angular sobre desenvolvimento web — em português | ✅ Concluído | [Ver online](https://vibecodeble.vercel.app) |
-| [mineralogia](https://github.com/marcosgmrs/mineralogia) | Catálogo satírico de minerais — ciência vs misticismo, com quiz interativo | ✅ Concluído | [Ver online](https://mineralogia.vercel.app) |
+## 🖥️ Este repositório: o portfólio [marc.os.eti.br](https://marc.os.eti.br)
 
----
+Feito em **Angular 21** (standalone, signals, control flow novo), publicado na Vercel. Alguns recursos vieram dos meus outros projetos:
 
-### 📈 Minha jornada
+- **Tema claro e escuro**: segue o sistema e lembra a escolha, sem "piscar" ao carregar (vindo da intranet e do OPI-RJ).
+- **Acessibilidade**: tamanho do texto, alto contraste, link "pular para o conteúdo", foco visível e respeito ao "reduzir movimento" (vindo do OPI-RJ e da intranet).
+- **Cabeçalhos de segurança**: Content-Security-Policy sem scripts inline e outros cabeçalhos em [`vercel.json`](vercel.json) (vindo do painel de suporte).
+- **Cartão no terminal**: `curl marc.os.eti.br` responde em texto, via [`middleware.js`](middleware.js) na borda da Vercel (mesmo padrão do middleware do OPI-RJ).
+- **Card de compartilhamento** (Open Graph) para LinkedIn e WhatsApp.
+- **CI** no GitHub Actions: build e testes a cada push (vindo da OPI API).
+- **Identidade visual própria**, a marca **marc·os**: guia em [`docs/IDENTIDADE.md`](docs/IDENTIDADE.md).
 
-![Fundamentos](https://progress-bar.xyz/100/?title=Fundamentos+%28Terminal+%2F+Git+%2F+JS%29&width=500&color=FF6B35)
-![TypeScript](https://progress-bar.xyz/100/?title=TypeScript&width=500&color=FF6B35)
-![Angular+Fundamentos](https://progress-bar.xyz/100/?title=Angular+Fundamentos&width=500&color=FF6B35)
-![Angular+Avancado](https://progress-bar.xyz/80/?title=Angular+Avan%C3%A7ado&width=500&color=FF6B35)
-![RxJS](https://progress-bar.xyz/60/?title=RxJS&width=500&color=FF6B35)
+```bash
+npm install
+npm start          # http://localhost:4200
+npm test           # testes (Vitest)
+npx ng build       # build de produção em dist/
+```
+
+Configuração do domínio e do e-mail: [`docs/DNS.md`](docs/DNS.md).

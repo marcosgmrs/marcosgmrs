@@ -1,0 +1,90 @@
+:host {
+  position: relative;
+  display: flex;
+}
+
+.icone-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: none;
+  color: var(--cor-texto-secundario);
+}
+
+.icone-btn:hover,
+.icone-btn[aria-expanded='true'] {
+  color: var(--cor-destaque);
+}
+
+.painel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 220px;
+  padding: 16px;
+  background: var(--cor-fundo-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 200;
+  animation: surgir 0.15s ease-out;
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rotulo {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cor-texto-secundario);
+}
+
+.segmentos {
+  display: flex;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.segmentos button {
+  flex: 1;
+  height: 34px;
+  border-radius: 0;
+  background: none;
+  color: var(--cor-texto-secundario);
+  font-weight: 600;
+}
+
+.segmentos button + button {
+  border-left: 1px solid var(--cor-borda);
+}
+
+.segmentos button.ativo {
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+}
+
+.chave {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--cor-texto);
+  cursor: pointer;
+}
+
+.chave input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--cor-destaque);
+  cursor: pointer;
+}

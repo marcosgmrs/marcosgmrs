@@ -1,3 +1,23 @@
+/* Link "Pular para o conteúdo": invisível até receber foco pelo teclado (Tab) */
+.pular {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 300;
+  padding: 10px 16px;
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+  border-radius: var(--raio);
+  font-size: 14px;
+  font-weight: 600;
+  transition: top 0.15s;
+}
+
+.pular:focus {
+  top: 12px;
+  opacity: 1;
+}
+
 nav {
   display: flex;
   align-items: center;
@@ -6,71 +26,116 @@ nav {
   border-bottom: 1px solid var(--cor-borda);
   position: sticky;
   top: 0;
-  background: rgba(10, 10, 10, 0.95);
+  background: var(--cor-fundo-nav);
   z-index: 100;
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
 
+/* Wordmark marc·os: o ponto dourado é a assinatura da marca */
 .nav-logo {
-  font-size: 18px;
+  display: inline-flex;
+  align-items: baseline;
+  font-size: 20px;
   font-weight: 600;
-  color: var(--cor-destaque);
-  letter-spacing: 0.1em;
+  letter-spacing: -0.02em;
+  color: var(--cor-texto);
 }
 
 .nav-logo:hover {
   opacity: 1;
 }
 
+.ponto {
+  display: inline-block;
+  width: 0.26em;
+  height: 0.26em;
+  margin: 0 0.07em;
+  border-radius: 50%;
+  background: var(--cor-destaque);
+}
+
+/* No hover o ponto pisca como um cursor de terminal */
+.nav-logo:hover .ponto {
+  animation: piscar 1s steps(1) infinite;
+}
+
+@keyframes piscar {
+  50% { opacity: 0; }
+}
+
 .nav-links {
   display: flex;
+  align-items: center;
   gap: 32px;
 }
 
-.nav-links a {
+.nav-links > a {
   color: var(--cor-texto-secundario);
   font-size: 14px;
   font-weight: 400;
   transition: color 0.2s;
 }
 
-.nav-links a:hover {
+.nav-links > a:hover {
   color: var(--cor-texto);
   opacity: 1;
 }
 
-.nav-links a.active {
+.nav-links > a.active {
   color: var(--cor-texto);
 }
 
-.nav-links a.nav-email {
+.nav-acoes {
   display: flex;
   align-items: center;
-  padding-left: 24px;
+  gap: 4px;
+  padding-left: 20px;
   border-left: 1px solid var(--cor-borda);
 }
 
-.nav-links a.nav-email:hover {
+.icone-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: none;
+  color: var(--cor-texto-secundario);
+}
+
+.icone-btn:hover {
   color: var(--cor-destaque);
+  opacity: 1;
 }
 
 .conteudo {
+  display: block;
   max-width: 1000px;
   margin: 0 auto;
   padding: 80px 48px;
 }
 
+/* O <main> recebe foco pelo "Pular para o conteúdo"; não precisa de contorno */
+.conteudo:focus {
+  outline: none;
+}
+
 footer {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
   gap: 12px;
   padding: 32px 24px;
   border-top: 1px solid var(--cor-borda);
   font-size: 13px;
   color: var(--cor-texto-secundario);
-  font-family: monospace;
+  font-family: var(--fonte-mono);
+}
+
+.rodape-marca {
+  border-radius: 5px;
 }
 
 footer a {
@@ -84,24 +149,24 @@ footer a:hover {
 
 @media (max-width: 768px) {
   nav {
-    padding: 16px 24px;
+    padding: 14px 24px;
     flex-direction: column;
-    gap: 16px;
+    align-items: stretch;
+    gap: 12px;
   }
 
   .nav-links {
     gap: 16px;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
   }
 
-  /* nav é sticky, então já serve de referência para o absolute.
-     No mobile o ícone vai para o canto, ao lado do logo */
-  .nav-links a.nav-email {
+  /* nav é sticky, então já serve de referência para o absolute:
+     no celular os ícones vão para a primeira linha, à direita do logo */
+  .nav-acoes {
     position: absolute;
-    top: 18px;
-    right: 24px;
+    top: 12px;
+    right: 16px;
     padding-left: 0;
     border-left: none;
   }

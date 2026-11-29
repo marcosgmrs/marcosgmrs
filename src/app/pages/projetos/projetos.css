@@ -25,11 +25,13 @@
 .projeto-card {
   padding: 32px;
   background: var(--cor-fundo-card);
-  transition: background 0.2s;
+  transition: background 0.2s, box-shadow 0.2s;
+  animation: surgir 0.5s ease-out both;
 }
 
 .projeto-card:hover {
   background: var(--cor-fundo-hover);
+  box-shadow: inset 2px 0 0 var(--cor-destaque);
 }
 
 .projeto-topo {
@@ -43,7 +45,7 @@
   font-size: 18px;
   font-weight: 500;
   color: var(--cor-texto);
-  font-family: monospace;
+  font-family: var(--fonte-mono);
 }
 
 .projeto-links {
@@ -89,7 +91,7 @@
   border: 1px solid var(--cor-borda);
   border-radius: 2px;
   color: var(--cor-texto-secundario);
-  font-family: monospace;
+  font-family: var(--fonte-mono);
 }
 
 @media (max-width: 768px) {

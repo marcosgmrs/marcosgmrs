@@ -1,23 +1,75 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* ------------------------------------------------------------------
+   Tokens da marca marc·os (ver docs/IDENTIDADE.md)
+   O tema vem do atributo data-tema no <html>, aplicado por
+   public/preferencias.js antes do primeiro desenho e depois pelo TemaService.
+   ------------------------------------------------------------------ */
+
+/* Escuro (padrão) */
 :root {
   --cor-fundo: #0a0a0a;
   --cor-fundo-card: #111111;
   --cor-fundo-hover: #161616;
+  --cor-fundo-nav: rgba(10, 10, 10, 0.88);
   --cor-borda: #222222;
   --cor-primaria: #e2e2e2;
   --cor-destaque: #c8b560;
   --cor-texto: #e2e2e2;
-  --cor-texto-secundario: #666666;
+  --cor-texto-secundario: #8a8a8a;
+  --cor-disponivel: #4ade80;
   --fonte: 'Inter', system-ui, sans-serif;
+  --fonte-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --raio: 4px;
+  color-scheme: dark;
 }
+
+/* Claro: fundo papel, dourado escurecido para manter contraste AA */
+:root[data-tema='claro'] {
+  --cor-fundo: #f7f6f2;
+  --cor-fundo-card: #ffffff;
+  --cor-fundo-hover: #f0eee7;
+  --cor-fundo-nav: rgba(247, 246, 242, 0.88);
+  --cor-borda: #e2dfd5;
+  --cor-primaria: #1a1a1a;
+  --cor-destaque: #7d6818;
+  --cor-texto: #1a1a1a;
+  --cor-texto-secundario: #5c5b55;
+  --cor-disponivel: #15803d;
+  color-scheme: light;
+}
+
+/* Alto contraste (escuro) */
+:root[data-contraste='alto'] {
+  --cor-fundo: #000000;
+  --cor-fundo-card: #000000;
+  --cor-fundo-hover: #1a1a1a;
+  --cor-fundo-nav: #000000;
+  --cor-borda: #ffffff;
+  --cor-destaque: #ffd84d;
+  --cor-texto: #ffffff;
+  --cor-texto-secundario: #e6e6e6;
+}
+
+/* Alto contraste (claro) */
+:root[data-contraste='alto'][data-tema='claro'] {
+  --cor-fundo: #ffffff;
+  --cor-fundo-card: #ffffff;
+  --cor-fundo-hover: #eeeeee;
+  --cor-fundo-nav: #ffffff;
+  --cor-borda: #000000;
+  --cor-destaque: #4d3f00;
+  --cor-texto: #000000;
+  --cor-texto-secundario: #1f1f1f;
+}
+
+/* Tamanho do texto: o layout usa px, então o zoom escala tudo junto (mesma técnica do OPI-RJ) */
+:root[data-fonte='grande'] body { zoom: 1.12; }
+:root[data-fonte='muito-grande'] body { zoom: 1.25; }
 
 body {
   background-color: var(--cor-fundo);
@@ -26,6 +78,12 @@ body {
   font-size: 16px;
   line-height: 1.6;
   min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+::selection {
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
 }
 
 h1, h2, h3, h4 {
@@ -43,6 +101,11 @@ a:hover {
   opacity: 0.7;
 }
 
+:root[data-contraste='alto'] a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
 button {
   cursor: pointer;
   font-family: var(--fonte);
@@ -50,4 +113,27 @@ button {
   border: none;
   border-radius: var(--raio);
   transition: all 0.2s;
+}
+
+/* Foco visível só para teclado */
+:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Quem pede menos movimento no sistema não recebe animações */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Entrada suave usada em várias páginas */
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
 }
