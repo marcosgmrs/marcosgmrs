@@ -112,28 +112,41 @@ Troca só o servidor SMTP do passo 2.4; o recebimento continua igual.
    `smtp-relay.brevo.com`, porta `587`, login = "SMTP login" da Brevo, senha = SMTP key.
 5. Com isso o DKIM sai como `marc.os.eti.br` e o DMARC passa a dar PASS.
 
-## 3. Currículo no DNS
+## 3. Currículo: cv.marc.os.eti.br (web, terminal e DNS)
 
-Easter egg: um currículo consultável pelo terminal.
+O currículo tem uma fonte só, `src/app/dados/curriculo.data.ts`, e três saídas:
+
+| Onde | Como | O quê |
+|---|---|---|
+| Navegador | https://cv.marc.os.eti.br (ou marc.os.eti.br/cv) | Página de uma folha, com "Salvar em PDF" |
+| Terminal | `curl cv.marc.os.eti.br` | O currículo em texto (middleware) |
+| DNS | `dig TXT cv.marc.os.eti.br +short` | Um resumo em registros TXT |
+
+### 3.1 O nome `cv.marc` precisa de registro próprio
+
+O coringa `*` **não cobre** `cv.marc.os.eti.br`: como o `marc` já tem registros, o DNS procura
+um coringa `*.marc`, que não existe. E um CNAME não pode dividir o nome com registros TXT. Por
+isso o `cv.marc` usa um registro **A** (que convive com TXT):
+
+| Tipo | Nome | Conteúdo | Proxy |
+|---|---|---|---|
+| A | `cv.marc` | `216.198.79.1` | DNS only (nuvem cinza) |
+
+Na Vercel, o domínio `cv.marc.os.eti.br` é adicionado ao projeto `marcosgmrs` (o mesmo do
+portfólio). O Angular reconhece o subdomínio e mostra só o currículo.
+
+### 3.2 Registros TXT (para o `dig`)
+
+Não copie de uma tabela: gere a partir dos dados, para nunca ficar desatualizado.
 
 ```bash
-dig TXT cv.marc.os.eti.br +short
-nslookup -q=TXT cv.marc.os.eti.br   # Windows
+npm run cv:dns
 ```
 
-Cada linha é um registro TXT separado (o DNS não garante a ordem de vários TXT no mesmo
-nome, por isso cada assunto tem o seu). Regras: no máximo 255 caracteres por registro e
-**sem acentos** — o `dig` exibe acento como `\195\163`.
+O script imprime um registro por linha (nome e conteúdo), já **sem acentos** (o `dig` mostra
+`ã` como `\195\163`) e com no máximo **255 caracteres** (ele avisa se passar). Na Cloudflare,
+crie um TXT para cada linha, com o conteúdo **sem aspas** (ela adiciona sozinha):
+`cv.marc`, `contato.cv.marc`, `xp.cv.marc`, `stack.cv.marc` e `projetos.cv.marc`.
 
-| Tipo | Nome | Conteúdo |
-|---|---|---|
-| TXT | `cv.marc` | `Marcos Guimaraes \| Desenvolvedor Full-stack (Angular + NestJS) \| Sao Goncalo, RJ - aberto a remoto \| Mais: dig TXT {contato,projetos,stack,xp}.cv.marc.os.eti.br +short` |
-| TXT | `contato.cv.marc` | `contato@marc.os.eti.br \| https://marc.os.eti.br \| linkedin.com/in/marcosgmrs \| github.com/marcosgmrs` |
-| TXT | `projetos.cv.marc` | `Intranet SEDSODH (interno) \| OPI-RJ opi-rj.os.eti.br \| OPI API opi-api.os.eti.br \| SIME sime.os.eti.br \| Vibe Coding vibecoding.os.eti.br \| aprenda-angular.os.eti.br \| mineralogia.os.eti.br` |
-| TXT | `stack.cv.marc` | `Dia a dia: HTML, CSS, JavaScript, TypeScript, Angular, RxJS, Git \| Primeiros passos: React, NestJS, PostgreSQL, Docker, Python \| Infra: Windows, Linux, redes, manutencao de PCs` |
-| TXT | `xp.cv.marc` | `2026- Suporte Tecnico e Dev Full-stack SEDSODH-RJ (intranet, painel de suporte) \| 2023-26 Suporte Tecnico SEPPENRJ \| 2022-23 Instrutor de Sistemas, Esc. Tec. San Marino \| 2022 Instrutor, Onyou \| Tecnico em Processamento de Dados` |
+Mudou o currículo? Rode `npm run cv:dns` de novo e atualize os TXT que mudaram.
 
-> Na tabela acima o `|` aparece como `\|` só por causa do Markdown. Na Cloudflare, cole
-> com `|` normal e **sem aspas** (ela adiciona as aspas sozinha).
-
-Quando mudar projetos ou experiência no site, lembre de atualizar estes registros também.

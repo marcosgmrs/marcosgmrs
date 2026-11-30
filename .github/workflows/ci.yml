@@ -20,8 +20,12 @@ jobs:
           cache: npm
       - name: Instalar dependências
         run: npm ci
-      - name: Middleware (cartão do curl) carrega e responde
+      - name: Middleware gerado está em dia com src/borda/borda.ts
+        run: npm run middleware -- --conferir
+      - name: Middleware (cartão e currículo no curl) carrega e responde
         run: npm run test:middleware
+      - name: Registros TXT do currículo cabem no DNS (255 caracteres)
+        run: npm run cv:dns
       - name: Build de produção
         run: npx ng build
       - name: Testes

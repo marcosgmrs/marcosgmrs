@@ -137,3 +137,48 @@ button {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
+
+/* Some da tela, mas continua para leitores de tela */
+.visualmente-oculto {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Impressão (currículo em PDF): papel branco, texto preto ---------- */
+@media print {
+  :root,
+  :root[data-tema],
+  :root[data-contraste] {
+    --cor-fundo: #ffffff;
+    --cor-fundo-card: #ffffff;
+    --cor-texto: #000000;
+    --cor-texto-secundario: #333333;
+    --cor-borda: #cccccc;
+    --cor-destaque: #000000;
+    color-scheme: light;
+  }
+
+  body {
+    zoom: 1 !important;
+    transition: none;
+    font-size: 10pt;
+  }
+
+  .nao-imprimir {
+    display: none !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  @page {
+    size: A4;
+    margin: 14mm 14mm;
+  }
+}

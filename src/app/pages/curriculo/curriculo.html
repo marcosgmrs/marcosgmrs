@@ -1,0 +1,108 @@
+<article class="cv" aria-labelledby="cv-nome">
+  <header class="cabeca">
+    <div>
+      <h1 id="cv-nome">{{ cv.nome }}</h1>
+      <p class="cargo">{{ cv.cargo }}</p>
+      <p class="local">{{ cv.local }}</p>
+    </div>
+    <ul class="contatos" aria-label="Contato">
+      <li><a [href]="'mailto:' + cv.contatos.email">{{ cv.contatos.email }}</a></li>
+      <li><a [href]="cv.contatos.site">{{ curto(cv.contatos.site) }}</a></li>
+      <li><a [href]="cv.contatos.linkedin">{{ curto(cv.contatos.linkedin) }}</a></li>
+      <li><a [href]="cv.contatos.github">{{ curto(cv.contatos.github) }}</a></li>
+    </ul>
+  </header>
+
+  <div class="acoes nao-imprimir">
+    <button type="button" class="botao" (click)="imprimir()">Salvar em PDF</button>
+    <a class="botao secundario" [href]="cv.contatos.site">Ver o portfólio completo</a>
+  </div>
+
+  <section class="resumo" aria-labelledby="t-resumo">
+    <h2 id="t-resumo" class="visualmente-oculto">Resumo</h2>
+    <p>{{ cv.resumo }}</p>
+  </section>
+
+  <div class="colunas">
+    <div class="principal">
+      <section aria-labelledby="t-exp">
+        <h2 id="t-exp">Experiência</h2>
+        <ol class="lista">
+          @for (e of cv.experiencias; track e.periodo + e.onde) {
+            <li class="item">
+              <p class="periodo">{{ e.periodo }}</p>
+              <div>
+                <h3>{{ e.cargo }}</h3>
+                <p class="onde">{{ e.onde }}</p>
+                @if (e.feitos.length) {
+                  <ul class="feitos">
+                    @for (f of e.feitos; track f) {
+                      <li>{{ f }}</li>
+                    }
+                  </ul>
+                }
+              </div>
+            </li>
+          }
+        </ol>
+      </section>
+
+      <section aria-labelledby="t-proj">
+        <h2 id="t-proj">Projetos abertos</h2>
+        <ul class="projetos">
+          @for (p of cv.projetos; track p.nome) {
+            <li>
+              <h3>
+                {{ p.nome }}
+                @if (p.url) {
+                  <a [href]="p.url" class="url">{{ curto(p.url) }}</a>
+                }
+              </h3>
+              <p>{{ p.descricao }} <span class="stack">{{ p.stack }}</span></p>
+            </li>
+          }
+        </ul>
+      </section>
+    </div>
+
+    <aside class="lateral">
+      <section aria-labelledby="t-comp">
+        <h2 id="t-comp">Competências</h2>
+        <dl>
+          @for (c of cv.competencias; track c.grupo) {
+            <div>
+              <dt>{{ c.grupo }}</dt>
+              <dd>{{ c.itens }}</dd>
+            </div>
+          }
+        </dl>
+      </section>
+
+      <section aria-labelledby="t-form">
+        <h2 id="t-form">Formação</h2>
+        <dl>
+          @for (f of cv.formacao; track f.curso) {
+            <div>
+              <dt>{{ f.curso }}</dt>
+              <dd>{{ f.onde }} · {{ f.periodo }}</dd>
+            </div>
+          }
+        </dl>
+      </section>
+
+      <section aria-labelledby="t-idi">
+        <h2 id="t-idi">Idiomas</h2>
+        <ul class="idiomas">
+          @for (i of cv.idiomas; track i.idioma) {
+            <li><strong>{{ i.idioma }}</strong> {{ i.nivel }}</li>
+          }
+        </ul>
+      </section>
+
+      <p class="terminal nao-imprimir">
+        Também no terminal:<br />
+        <code>curl cv.marc.os.eti.br</code>
+      </p>
+    </aside>
+  </div>
+</article>

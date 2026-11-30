@@ -4,8 +4,8 @@
 import assert from 'node:assert/strict';
 import middleware, { config } from '../middleware.js';
 
-const pedir = (ua) =>
-  middleware(new Request('https://marc.os.eti.br/', { headers: { 'user-agent': ua } }));
+const pedir = (ua, url = 'https://marc.os.eti.br/') =>
+  middleware(new Request(url, { headers: { 'user-agent': ua } }));
 
 assert.equal(config.runtime, 'nodejs', 'o runtime "edge" foi descontinuado pela Vercel');
 
@@ -25,4 +25,12 @@ const ps = await pedir('Mozilla/5.0 (Windows NT; Windows NT 10.0) WindowsPowerSh
 assert.match(ps, /Marcos Guimarães/);
 assert.doesNotMatch(ps, /\x1b\[/);
 
-console.log('middleware.js ok: navegador, curl e PowerShell');
+// Currículo: no subdomínio cv. e em /cv
+for (const url of ['https://cv.marc.os.eti.br/', 'https://marc.os.eti.br/cv']) {
+  const cv = await pedir('curl/8.5.0', url).text();
+  assert.match(cv, /EXPERIÊNCIA/, `currículo em ${url}`);
+  assert.match(cv, /SEDSODH/);
+}
+assert.equal(pedir('Mozilla/5.0 Chrome/140', 'https://cv.marc.os.eti.br/'), undefined);
+
+console.log('middleware.js ok: navegador, curl, PowerShell e currículo');

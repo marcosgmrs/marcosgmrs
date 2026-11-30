@@ -1,0 +1,303 @@
+.cv {
+  display: grid;
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+  animation: surgir 0.4s ease-out both;
+}
+
+.cabeca {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--cor-destaque);
+}
+
+h1 {
+  font-size: clamp(28px, 4.4vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.cargo {
+  margin-top: 6px;
+  font-size: 18px;
+  color: var(--cor-destaque);
+}
+
+.local {
+  color: var(--cor-texto-secundario);
+}
+
+.contatos {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  list-style: none;
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.botao:hover {
+  opacity: 0.85;
+}
+
+.botao.secundario {
+  background: none;
+  color: var(--cor-texto);
+  border-color: var(--cor-borda);
+  font-weight: 500;
+}
+
+.resumo p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.colunas {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 40px;
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+section + section {
+  margin-top: 32px;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.lista {
+  display: grid;
+  gap: 20px;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+}
+
+.periodo {
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+  color: var(--cor-texto-secundario);
+  padding-top: 2px;
+}
+
+.onde {
+  font-size: 14.5px;
+  color: var(--cor-texto-secundario);
+}
+
+.feitos {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+  padding-left: 1.1em;
+  font-size: 15px;
+}
+
+.feitos li::marker {
+  color: var(--cor-destaque);
+}
+
+.projetos {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+}
+
+.projetos h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.url {
+  font-family: var(--fonte-mono);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+.projetos p {
+  font-size: 15px;
+}
+
+.stack {
+  display: block;
+  font-family: var(--fonte-mono);
+  font-size: 12.5px;
+  color: var(--cor-texto-secundario);
+}
+
+dl {
+  display: grid;
+  gap: 12px;
+}
+
+dt {
+  font-weight: 600;
+  font-size: 14.5px;
+}
+
+dd {
+  font-size: 14.5px;
+  color: var(--cor-texto-secundario);
+}
+
+.idiomas {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+  font-size: 14.5px;
+}
+
+.idiomas strong {
+  display: inline-block;
+  min-width: 92px;
+}
+
+.terminal {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--cor-texto-secundario);
+}
+
+.terminal code {
+  font-family: var(--fonte-mono);
+  color: var(--cor-texto);
+}
+
+@media (max-width: 760px) {
+  .colunas {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+/* ---------- Impressão / PDF: A4, preto no branco, links visíveis como texto ---------- */
+@media print {
+  .cv {
+    gap: 14px;
+    max-width: none;
+    animation: none;
+  }
+
+  .cabeca {
+    padding-bottom: 12px;
+  }
+
+  h1 {
+    font-size: 22pt;
+  }
+
+  .cargo {
+    font-size: 12pt;
+  }
+
+  .projetos p,
+  dd,
+  dt,
+  .idiomas {
+    font-size: 9pt;
+  }
+
+  .colunas {
+    grid-template-columns: 1.65fr 1fr;
+    gap: 22px;
+  }
+
+  section + section {
+    margin-top: 16px;
+  }
+
+  .lista {
+    gap: 10px;
+  }
+
+  .item {
+    grid-template-columns: 86px 1fr;
+    gap: 10px;
+  }
+
+  .periodo {
+    white-space: nowrap;
+    font-size: 8pt;
+  }
+
+  h3 {
+    font-size: 10.5pt;
+  }
+
+  .onde,
+  .stack,
+  .url {
+    font-size: 8.5pt;
+  }
+
+  .feitos {
+    gap: 2px;
+    margin-top: 4px;
+    font-size: 9pt;
+  }
+
+  .resumo p {
+    font-size: 9.5pt;
+    line-height: 1.55;
+  }
+
+  h2 {
+    margin-bottom: 8px;
+    font-size: 8.5pt;
+  }
+
+  dl {
+    gap: 6px;
+  }
+
+  .item,
+  .projetos li {
+    break-inside: avoid;
+  }
+}

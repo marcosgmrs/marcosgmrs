@@ -1,15 +1,17 @@
-<a class="pular" href="#conteudo" (click)="pularParaConteudo($event)">Pular para o conteúdo</a>
+<a class="pular nao-imprimir" href="#conteudo" (click)="pularParaConteudo($event)">Pular para o conteúdo</a>
 
-<nav aria-label="Principal">
-  <a routerLink="/" class="nav-logo" aria-label="marc.os — página inicial">
+<nav aria-label="Principal" class="nao-imprimir">
+  <a [href]="ehCv ? site.url : '/'" class="nav-logo" aria-label="marc.os, página inicial do portfólio">
     <span>marc</span><span class="ponto" aria-hidden="true"></span><span>os</span>
   </a>
   <div class="nav-links">
+    @if (!ehCv) {
     <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" ariaCurrentWhenActive="page">Início</a>
     <a routerLink="/projetos" routerLinkActive="active" ariaCurrentWhenActive="page">Projetos</a>
     <a routerLink="/habilidades" routerLinkActive="active" ariaCurrentWhenActive="page">Habilidades</a>
     <a routerLink="/sobre" routerLinkActive="active" ariaCurrentWhenActive="page">Sobre</a>
     <a routerLink="/contato" routerLinkActive="active" ariaCurrentWhenActive="page">Contato</a>
+    }
     <div class="nav-acoes">
       <button
         type="button"
@@ -51,7 +53,7 @@
   <router-outlet />
 </main>
 
-<footer>
+<footer class="nao-imprimir">
   <img src="favicon.svg" alt="" width="20" height="20" class="rodape-marca" />
   <a [href]="site.url">{{ site.dominio }}</a>
   <span aria-hidden="true">·</span>
