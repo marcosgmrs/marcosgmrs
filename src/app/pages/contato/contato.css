@@ -2,7 +2,7 @@
   margin-bottom: 48px;
 }
 
-.contato-header h2 {
+.contato-header h1 {
   font-size: 32px;
   margin-bottom: 8px;
 }
@@ -46,7 +46,7 @@
   flex-shrink: 0;
 }
 
-.contato-card h4 {
+.contato-card h2 {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -108,4 +108,8 @@
   .contato-card {
     padding: 20px 24px;
   }
+}
+.contato-terminal a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

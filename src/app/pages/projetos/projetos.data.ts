@@ -44,33 +44,41 @@ export const PROJETOS: Projeto[] = [
     destaque: true
   },
   {
+    nome: 'Full-stack na prática',
+    descricao: 'Estudos livres de full-stack para quem sabe HTML e CSS: do primeiro servidor em Node aos sistemas acima, em 12 módulos e 52 aulas, com um resumo "em uma frase" em cada aula. Fundamentos (HTTP, REST, Git, SQL), as decisões da intranet e da OPI API no formato ADR e tendências de mercado (OpenAPI, Playwright, OpenTelemetry, RAG com pgvector).',
+    tecnologias: ['Angular 22', 'Signals', 'Zoneless', 'Vitest', 'Vercel Middleware', 'ADR'],
+    github: 'https://github.com/marcosgmrs/fullstack',
+    deploy: 'https://fullstack.os.eti.br',
+    destaque: true
+  },
+  {
     nome: 'Vibe Coding',
-    descricao: 'Plataforma educacional premium desenvolvida com Angular 18+, focada em performance zoneless, reatividade com Signals e fluxo de trabalho assistido por IA.',
-    tecnologias: ['Angular 18+', 'Signals', 'Zoneless', 'IA Assisted', 'TypeScript'],
+    descricao: 'Material livre sobre criar apps com IA com método (descrever, gerar, revisar): 8 módulos e 75 aulas. Busca com Ctrl+K, progresso salvo no navegador, prévia das aulas no WhatsApp e LinkedIn e leitura pelo terminal com curl, tudo gerado dos mesmos dados.',
+    tecnologias: ['Angular 22', 'Signals', 'Zoneless', 'Vitest', 'Vercel Middleware', 'CSP'],
     github: 'https://github.com/marcosgmrs/vibecoding',
     deploy: 'https://vibecoding.os.eti.br',
     destaque: true
   },
   {
-    nome: 'aprenda-angular',
-    descricao: 'Aplicação Angular completa, com finalidade educacional, reproduzindo de forma didática minha rotina de estudos.',
-    tecnologias: ['Angular 18', 'TypeScript', 'Signals', 'Breadcrumbs'],
+    nome: 'Aprenda Angular',
+    descricao: 'Curso livre de Angular em português, do terminal ao deploy: 63 aulas em Markdown, glossário, ferramentas e um simulado de entrevista, sempre com o Angular atual (signals, input(), @if/@for, zoneless).',
+    tecnologias: ['Angular 22', 'Signals', 'Markdown', 'Vitest', 'Vercel Middleware'],
     github: 'https://github.com/marcosgmrs/aprenda-angular',
     deploy: 'https://aprenda-angular.os.eti.br',
     destaque: true
   },
   {
-    nome: 'meu-app-angular',
-    descricao: 'Aplicação Angular completa com autenticação, rotas protegidas por guards, consumo de API REST, formulários reativos e dashboard de perfil com dados reais do GitHub.',
-    tecnologias: ['Angular 18', 'TypeScript', 'RxJS', 'GitHub API'],
+    nome: 'Estudos Angular',
+    descricao: 'Laboratório onde cada página demonstra uma técnica e diz em qual arquivo ela está: login de estudo com guard e interceptor que nunca vaza token para outra origem, resolver, perfil com dados reais da API do GitHub e o diário das aulas.',
+    tecnologias: ['Angular 22', 'Signals', 'Guards', 'Interceptors', 'GitHub API'],
     github: 'https://github.com/marcosgmrs/estudos-angular',
     deploy: 'https://meu-app-angular.os.eti.br',
     destaque: true
   },
   {
-    nome: 'mineralogia',
-    descricao: 'Catálogo satírico de minerais comparando propriedades científicas com promessas esotéricas. Inclui quiz interativo e página de detalhe com revelação progressiva.',
-    tecnologias: ['Angular 21', 'TypeScript', 'CSS', 'Vercel'],
+    nome: 'Mineralogia',
+    descricao: 'Catálogo satírico de minerais: o que a geologia comprova e o que o mercado esotérico vende. Busca no endereço, revelação progressiva acessível e um quiz gerado do próprio catálogo.',
+    tecnologias: ['Angular 22', 'Signals', 'linkedSignal', 'Vitest', 'Vercel'],
     github: 'https://github.com/marcosgmrs/mineralogia',
     deploy: 'https://mineralogia.os.eti.br',
     destaque: true

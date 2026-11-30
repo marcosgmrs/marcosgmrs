@@ -59,6 +59,12 @@ var CURRICULO = {
   ],
   projetos: [
     {
+      nome: "Full-stack na pr\xE1tica",
+      descricao: "Full-stack para quem sabe HTML, a partir de sistemas em produ\xE7\xE3o, com decis\xF5es em formato ADR.",
+      stack: "Angular 22 \xB7 Vitest \xB7 Vercel",
+      url: "https://fullstack.os.eti.br"
+    },
+    {
       nome: "Vibe Coding",
       descricao: "Material livre sobre criar apps com IA com m\xE9todo; middleware com pr\xE9vias e curl.",
       stack: "Angular 22 \xB7 Vitest \xB7 Vercel",
@@ -116,6 +122,7 @@ function cartao(cores) {
     "",
     linha("stack", "Angular \xB7 NestJS \xB7 TypeScript \xB7 PostgreSQL \xB7 Docker"),
     linha("projetos", "Intranet SEDSODH \xB7 OPI-RJ \xB7 OPI API \xB7 SIME"),
+    linha("estudos", "fullstack \xB7 vibecoding \xB7 aprenda-angular .os.eti.br"),
     "",
     linha("site", ouro("https://marc.os.eti.br")),
     linha("e-mail", CURRICULO.contatos.email),
@@ -165,7 +172,7 @@ function curriculoEmTexto(cores) {
     ]),
     "",
     titulo("Projetos abertos"),
-    ...cv.projetos.map((p) => `   ${forte(p.nome.padEnd(18))}${(p.url ?? "").replace("https://", "").padEnd(28)}${fraco(p.stack)}`),
+    ...cv.projetos.map((p) => `   ${forte(p.nome.padEnd(24))}${(p.url ?? "").replace("https://", "")}`),
     "",
     titulo("Compet\xEAncias"),
     ...cv.competencias.map((c) => `   ${fraco(c.grupo.padEnd(20))}${c.itens}`),

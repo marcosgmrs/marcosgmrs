@@ -25,6 +25,7 @@ Vim do suporte e da sala de aula: são mais de 15 anos de infraestrutura e de en
 
 ```bash
 curl marc.os.eti.br                 # meu cartão de visita no terminal
+curl cv.marc.os.eti.br              # o currículo completo, em texto
 dig TXT cv.marc.os.eti.br +short    # e o currículo, direto do DNS
 ```
 
@@ -60,16 +61,17 @@ dig TXT cv.marc.os.eti.br +short    # e o currículo, direto do DNS
 | **OPI-RJ** 🔒 | Observatório da Pessoa Idosa do RJ: mapa dos 92 municípios, indicadores, comparador e dados abertos | React · Vite · Leaflet | [opi-rj.os.eti.br](https://opi-rj.os.eti.br) |
 | **OPI API** 🔒 | API que coleta, versiona e serve os indicadores do OPI, com coletores agendados | Python · FastAPI · PostgreSQL | [opi-api.os.eti.br](https://opi-api.os.eti.br) |
 | **SIME** 🔒 | Sistema de monitoramento sobre o envelhecimento (SEIJES/SEDSODH) | Angular 21 · ApexCharts · Python | [sime.os.eti.br](https://sime.os.eti.br) |
-| [**Vibe Coding**](https://github.com/marcosgmrs/vibecoding) | Plataforma educacional com Signals, zoneless e fluxo assistido por IA | Angular | [vibecoding.os.eti.br](https://vibecoding.os.eti.br) |
-| [**Aprenda Angular**](https://github.com/marcosgmrs/aprenda-angular) | Site educacional sobre desenvolvimento web, em português | Angular | [aprenda-angular.os.eti.br](https://aprenda-angular.os.eti.br) |
-| [**estudos-angular**](https://github.com/marcosgmrs/estudos-angular) | Autenticação, guards, interceptors e dashboard com a API do GitHub | Angular · RxJS | [meu-app-angular.os.eti.br](https://meu-app-angular.os.eti.br) |
-| [**mineralogia**](https://github.com/marcosgmrs/mineralogia) | Catálogo satírico de minerais: ciência vs. misticismo, com quiz | Angular | [mineralogia.os.eti.br](https://mineralogia.os.eti.br) |
+| [**Full-stack na prática**](https://github.com/marcosgmrs/fullstack) | Full-stack para quem sabe HTML: do primeiro servidor aos sistemas acima, com decisões em formato ADR e tendências de mercado | Angular 22 · Vitest · Vercel | [fullstack.os.eti.br](https://fullstack.os.eti.br) |
+| [**Vibe Coding**](https://github.com/marcosgmrs/vibecoding) | Criar apps com IA com método: 75 aulas, busca com Ctrl+K e leitura pelo `curl` | Angular 22 · Vitest · Vercel | [vibecoding.os.eti.br](https://vibecoding.os.eti.br) |
+| [**Aprenda Angular**](https://github.com/marcosgmrs/aprenda-angular) | Curso livre de Angular em português, do terminal ao deploy, com simulado de entrevista | Angular 22 · Markdown | [aprenda-angular.os.eti.br](https://aprenda-angular.os.eti.br) |
+| [**Estudos Angular**](https://github.com/marcosgmrs/estudos-angular) | Laboratório: cada página mostra uma técnica (guards, interceptor, resolver, API do GitHub) | Angular 22 · Signals | [meu-app-angular.os.eti.br](https://meu-app-angular.os.eti.br) |
+| [**Mineralogia**](https://github.com/marcosgmrs/mineralogia) | Catálogo satírico de minerais: ciência × misticismo, com quiz gerado do catálogo | Angular 22 · Signals | [mineralogia.os.eti.br](https://mineralogia.os.eti.br) |
 
 🔒 repositório privado
 
 ## 🖥️ Este repositório: o portfólio [marc.os.eti.br](https://marc.os.eti.br)
 
-Feito em **Angular 21** (standalone, signals, control flow novo), publicado na Vercel. Alguns recursos vieram dos meus outros projetos:
+Feito em **Angular 22** (standalone, signals, sem zone.js), publicado na Vercel. Alguns recursos vieram dos meus outros projetos:
 
 - **Tema claro e escuro**: segue o sistema e lembra a escolha, sem "piscar" ao carregar (vindo da intranet e do OPI-RJ).
 - **Acessibilidade**: tamanho do texto, alto contraste, link "pular para o conteúdo", foco visível e respeito ao "reduzir movimento" (vindo do OPI-RJ e da intranet).
@@ -77,13 +79,15 @@ Feito em **Angular 21** (standalone, signals, control flow novo), publicado na V
 - **Cartão no terminal**: `curl marc.os.eti.br` responde em texto, via [`middleware.js`](middleware.js) na borda da Vercel (mesmo padrão do middleware do OPI-RJ).
 - **Card de compartilhamento** (Open Graph) para LinkedIn e WhatsApp.
 - **CI** no GitHub Actions: build e testes a cada push (vindo da OPI API).
+- **Currículo** em [cv.marc.os.eti.br](https://cv.marc.os.eti.br): uma fonte de dados ([`curriculo.data.ts`](src/app/dados/curriculo.data.ts)) para três saídas, a página pronta para imprimir em uma folha A4, o texto no `curl` e os registros TXT do DNS (`npm run cv:dns`).
 - **Identidade visual própria**, a marca **marc·os**: guia em [`docs/IDENTIDADE.md`](docs/IDENTIDADE.md).
 
 ```bash
 npm install
 npm start          # http://localhost:4200
 npm test           # testes (Vitest)
-npm run test:middleware  # cartão do curl (middleware.js) carrega e responde
+npm run test:middleware  # cartão e currículo do curl (middleware.js) carregam e respondem
+npm run cv:dns     # texto dos registros TXT do currículo
 npx ng build       # build de produção em dist/
 ```
 

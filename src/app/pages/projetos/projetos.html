@@ -1,5 +1,5 @@
 <div class="projetos-header">
-  <h2>Projetos</h2>
+  <h1>Projetos</h1>
   <p>Do aprendizado aos sistemas em produção no serviço público.</p>
 </div>
 
@@ -7,7 +7,7 @@
   @for (projeto of projetos; track projeto.nome) {
     <div class="projeto-card" [class.destaque]="projeto.destaque">
       <div class="projeto-topo">
-        <h3>{{ projeto.nome }}</h3>
+        <h2>{{ projeto.nome }}</h2>
         <div class="projeto-links">
           @if (projeto.github) {
             <a [href]="projeto.github" target="_blank" rel="noopener noreferrer">GitHub →</a>

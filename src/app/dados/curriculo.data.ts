@@ -75,6 +75,12 @@ export const CURRICULO = {
 
   projetos: [
     {
+      nome: 'Full-stack na prática',
+      descricao: 'Full-stack para quem sabe HTML, a partir de sistemas em produção, com decisões em formato ADR.',
+      stack: 'Angular 22 · Vitest · Vercel',
+      url: 'https://fullstack.os.eti.br',
+    },
+    {
       nome: 'Vibe Coding',
       descricao: 'Material livre sobre criar apps com IA com método; middleware com prévias e curl.',
       stack: 'Angular 22 · Vitest · Vercel',
