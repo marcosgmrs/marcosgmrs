@@ -20,6 +20,8 @@ jobs:
           cache: npm
       - name: Instalar dependências
         run: npm ci
+      - name: Middleware (cartão do curl) carrega e responde
+        run: npm run test:middleware
       - name: Build de produção
         run: npx ng build
       - name: Testes

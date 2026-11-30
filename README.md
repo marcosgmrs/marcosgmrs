@@ -83,6 +83,7 @@ Feito em **Angular 21** (standalone, signals, control flow novo), publicado na V
 npm install
 npm start          # http://localhost:4200
 npm test           # testes (Vitest)
+npm run test:middleware  # cartão do curl (middleware.js) carrega e responde
 npx ng build       # build de produção em dist/
 ```
 

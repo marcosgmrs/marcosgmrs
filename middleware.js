@@ -9,7 +9,10 @@
 //  ao mudar lá, atualize aqui também.
 // =====================================================================
 
-// runtime Node.js: o "edge" foi descontinuado pela Vercel
+// runtime Node.js: o "edge" foi descontinuado pela Vercel.
+// O package.json tem "type": "module", então a Vercel carrega este arquivo como está
+// (sem converter para CommonJS). Arquivo único de propósito: no runtime Node.js a
+// Vercel NÃO empacota imports. Teste: npm run test:middleware (também roda no CI).
 export const config = { matcher: '/', runtime: 'nodejs' };
 
 // Terminais que entendem cores ANSI
